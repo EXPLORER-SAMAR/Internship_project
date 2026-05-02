@@ -1,0 +1,501 @@
+id,sex,birth_year,country,region,group,infection_reason,infection_order,infected_by,contact_number,confirmed_date,released_date,deceased_date,state
+1,male,1991.0,South Korea,Daegu,Community cluster,contact with patient,1,,45.0,2020-05-05,,,isolated
+2,male,2000.0,Japan,Sapporo,,overseas inflow,2,1.0,13.0,2020-05-20,2020-06-13,,released
+3,female,1963.0,South Korea,Incheon,,visit to Wuhan,3,1.0,0.0,2020-01-21,,,isolated
+4,female,1969.0,Japan,Tokyo,,visit to Wuhan,1,2.0,0.0,2020-02-09,,2020-03-17,deceased
+5,male,1997.0,China,Beijing,Community cluster,community spread,3,,0.0,2020-04-17,2020-05-07,,released
+6,male,1998.0,India,Mumbai,Family cluster,contact with patient,1,2.0,0.0,2020-02-03,2020-02-19,,released
+7,female,2003.0,China,Guangzhou,,contact with patient,1,1.0,0.0,2020-03-10,2020-03-27,,released
+8,female,1960.0,South Korea,Seoul,,,1,,1.0,2020-05-30,2020-06-26,,released
+9,male,1992.0,India,Mumbai,,community spread,2,,17.0,2020-05-09,2020-05-24,,released
+10,female,1983.0,Germany,Munich,,community spread,1,8.0,0.0,2020-04-09,2020-04-22,,released
+11,male,1945.0,Japan,Nagoya,Hospital cluster,visit to Wuhan,4,6.0,,2020-03-13,2020-04-17,,released
+12,male,1983.0,South Korea,Incheon,,group gathering,1,2.0,7.0,2020-02-02,,,isolated
+13,female,1987.0,China,Shenzhen,Family cluster,overseas inflow,1,,12.0,2020-02-28,2020-03-22,,released
+14,male,1992.0,South Korea,Seoul,Hospital cluster,hospital visit,1,,6.0,2020-05-22,2020-06-07,,released
+15,male,1980.0,USA,Houston,Family cluster,contact with patient,1,13.0,,2020-03-24,2020-04-03,,released
+16,male,1947.0,China,Shanghai,Hospital cluster,unknown,1,,0.0,2020-04-09,,,isolated
+17,female,1947.0,USA,Phoenix,,visit to Wuhan,2,,23.0,2020-05-21,,2020-05-30,deceased
+18,female,1980.0,Italy,Milan,,overseas inflow,5,7.0,28.0,2020-01-31,,,isolated
+19,female,1973.0,South Korea,Daegu,,contact with patient,1,,0.0,2020-06-18,2020-06-29,,released
+20,male,1983.0,Italy,Rome,Family cluster,community spread,2,,4.0,2020-02-23,,2020-02-28,deceased
+21,female,1986.0,Germany,Munich,Family cluster,community spread,1,14.0,28.0,2020-01-24,,,isolated
+22,female,1953.0,Japan,Sapporo,Workplace cluster,workplace exposure,1,,,2020-02-03,2020-02-25,,released
+23,female,1991.0,USA,Chicago,Community cluster,community spread,5,,,2020-06-18,2020-06-30,,released
+24,male,1954.0,India,Delhi,Hospital cluster,contact with patient,2,11.0,3.0,2020-02-01,,,isolated
+25,male,,Japan,Yokohama,Community cluster,visit to Wuhan,1,,5.0,2020-04-14,2020-04-23,,released
+26,male,,Germany,Munich,Family cluster,community spread,3,,3.0,2020-02-18,2020-03-22,,released
+27,female,2001.0,South Korea,Busan,,community spread,1,1.0,4.0,2020-02-15,,,isolated
+28,male,2001.0,Italy,Rome,,contact with patient,4,25.0,25.0,2020-01-22,,,isolated
+29,male,2009.0,Italy,Milan,Family cluster,contact with patient,4,8.0,,2020-03-21,,,isolated
+30,male,1976.0,Germany,Hamburg,,overseas inflow,2,1.0,1.0,2020-06-19,2020-07-12,,released
+31,male,1991.0,Japan,Yokohama,Family cluster,unknown,1,,1.0,2020-03-11,2020-03-27,,released
+32,male,1978.0,China,Wuhan,Community cluster,group gathering,4,2.0,18.0,2020-04-29,2020-05-25,,released
+33,female,1940.0,Japan,Osaka,Community cluster,overseas inflow,4,,,2020-03-12,2020-04-15,,released
+34,female,1971.0,China,Guangzhou,Community cluster,community spread,2,,4.0,2020-03-27,2020-04-28,,released
+35,male,1977.0,India,Delhi,Hospital cluster,unknown,1,,,2020-04-26,2020-05-14,,released
+36,male,1950.0,India,Chennai,,overseas inflow,1,,27.0,2020-05-22,,2020-06-01,deceased
+37,female,1942.0,South Korea,Busan,,group gathering,1,,5.0,2020-06-14,,2020-07-14,deceased
+38,female,2006.0,USA,Phoenix,Workplace cluster,overseas inflow,1,19.0,6.0,2020-03-11,,,isolated
+39,male,1972.0,South Korea,Seoul,Family cluster,unknown,1,18.0,27.0,2020-01-30,2020-03-01,,released
+40,male,1999.0,China,Shanghai,,community spread,2,,83.0,2020-06-07,2020-06-14,,released
+41,female,1976.0,China,Shanghai,Workplace cluster,contact with patient,1,32.0,15.0,2020-01-28,,,isolated
+42,female,1958.0,South Korea,Daegu,,community spread,3,,34.0,2020-06-19,,2020-07-26,deceased
+43,male,1963.0,South Korea,Incheon,Hospital cluster,contact with patient,2,,41.0,2020-05-02,2020-05-30,,released
+44,female,1964.0,South Korea,Seoul,,overseas inflow,3,,5.0,2020-05-08,2020-06-12,,released
+45,male,2005.0,South Korea,Seoul,Community cluster,community spread,1,35.0,15.0,2020-06-28,2020-07-05,,released
+46,male,1959.0,USA,Los Angeles,,workplace exposure,1,,28.0,2020-06-12,,,isolated
+47,male,1972.0,South Korea,Daegu,,,2,,10.0,2020-05-17,2020-06-16,,released
+48,female,1969.0,South Korea,Incheon,Community cluster,unknown,1,38.0,57.0,2020-03-10,,2020-03-22,deceased
+49,female,1966.0,Japan,Sapporo,Family cluster,unknown,2,27.0,23.0,2020-02-18,2020-03-02,,released
+50,female,2008.0,China,Guangzhou,Family cluster,hospital visit,1,,4.0,2020-02-23,2020-03-25,,released
+51,male,1956.0,South Korea,Incheon,Community cluster,overseas inflow,3,44.0,,2020-03-05,2020-04-12,,released
+52,female,1976.0,India,Bangalore,,overseas inflow,2,24.0,6.0,2020-03-05,2020-04-06,,released
+53,male,1999.0,China,Shenzhen,Hospital cluster,workplace exposure,2,,1.0,2020-06-27,2020-07-25,,released
+54,male,1957.0,USA,Chicago,,,1,,,2020-03-13,2020-03-26,,released
+55,female,1985.0,South Korea,Seoul,Family cluster,community spread,2,24.0,3.0,2020-04-14,,2020-05-11,deceased
+56,female,2005.0,South Korea,Seoul,Shincheonji Church,contact with patient,3,27.0,5.0,2020-02-05,2020-02-22,,released
+57,female,1987.0,China,Guangzhou,Family cluster,contact with patient,2,39.0,5.0,2020-02-14,2020-02-27,,released
+58,male,1989.0,South Korea,Seoul,Itaewon Club,contact with patient,1,,14.0,2020-03-19,2020-04-05,,released
+59,female,2004.0,India,Chennai,,visit to Wuhan,1,8.0,18.0,2020-06-11,2020-07-01,,released
+60,male,1954.0,Italy,Milan,Travel group,visit to Wuhan,1,28.0,12.0,2020-02-20,,2020-03-18,deceased
+61,female,2002.0,Germany,Cologne,,community spread,2,,,2020-03-22,,,isolated
+62,male,2001.0,Germany,Hamburg,Workplace cluster,community spread,3,,27.0,2020-03-17,,,isolated
+63,female,1988.0,Germany,Frankfurt,,contact with patient,1,,0.0,2020-02-03,2020-02-25,,released
+64,male,1947.0,China,Shanghai,,,1,53.0,4.0,2020-05-06,,2020-05-15,deceased
+65,female,,Japan,Nagoya,Hospital cluster,community spread,3,,0.0,2020-05-14,2020-06-05,,released
+66,male,1994.0,India,Bangalore,Hospital cluster,community spread,2,,19.0,2020-02-01,,,isolated
+67,female,1969.0,China,Shanghai,Hospital cluster,overseas inflow,2,19.0,23.0,2020-03-22,,,isolated
+68,male,1958.0,South Korea,Incheon,,contact with patient,3,58.0,1.0,2020-05-15,2020-06-27,,released
+69,male,1940.0,China,Guangzhou,Workplace cluster,contact with patient,2,58.0,37.0,2020-02-22,2020-04-02,,released
+70,female,1987.0,South Korea,Incheon,,unknown,3,1.0,46.0,2020-03-28,,,isolated
+71,female,1961.0,Italy,Turin,,visit to Wuhan,4,,4.0,2020-06-11,2020-07-13,,released
+72,female,1987.0,Japan,Nagoya,,community spread,4,39.0,6.0,2020-04-29,2020-06-03,,released
+73,male,1949.0,Japan,Yokohama,,workplace exposure,3,69.0,,2020-06-05,,2020-06-28,deceased
+74,male,1997.0,South Korea,Seoul,Hospital cluster,contact with patient,1,,11.0,2020-01-23,2020-02-14,,released
+75,female,1971.0,Japan,Osaka,Workplace cluster,overseas inflow,2,,,2020-05-22,2020-06-01,,released
+76,male,1972.0,South Korea,Daegu,Community cluster,workplace exposure,1,61.0,11.0,2020-04-29,2020-05-23,,released
+77,female,1982.0,Japan,Sapporo,,contact with patient,2,,4.0,2020-01-31,,,isolated
+78,male,1985.0,Italy,Turin,Community cluster,unknown,4,,0.0,2020-02-23,2020-03-24,,released
+79,male,1947.0,Japan,Tokyo,,contact with patient,2,26.0,17.0,2020-06-29,2020-08-04,,released
+80,female,1968.0,China,Shanghai,,unknown,1,36.0,8.0,2020-06-05,2020-06-21,,released
+81,male,1963.0,Italy,Turin,Shincheonji Church,workplace exposure,3,64.0,,2020-04-27,2020-05-25,,released
+82,female,1963.0,Japan,Yokohama,Community cluster,contact with patient,1,,40.0,2020-02-25,,2020-03-12,deceased
+83,female,1994.0,Italy,Naples,,community spread,1,,,2020-04-27,2020-05-10,,released
+84,female,1969.0,China,Shenzhen,,overseas inflow,3,,11.0,2020-04-12,,,isolated
+85,female,1952.0,South Korea,Incheon,,workplace exposure,4,,1.0,2020-04-28,2020-05-28,,released
+86,male,1991.0,Germany,Frankfurt,Shincheonji Church,visit to Wuhan,1,,10.0,2020-06-11,2020-07-07,,released
+87,male,2008.0,Japan,Osaka,Hospital cluster,contact with patient,1,,5.0,2020-05-21,,2020-06-15,deceased
+88,male,1992.0,South Korea,Daegu,Shincheonji Church,unknown,1,23.0,22.0,2020-02-27,2020-03-17,,released
+89,female,1957.0,USA,Phoenix,,community spread,2,,17.0,2020-06-12,2020-07-08,,released
+90,male,1946.0,South Korea,Incheon,Workplace cluster,,2,,,2020-06-04,,2020-07-05,deceased
+91,female,2005.0,Japan,Sapporo,Workplace cluster,community spread,1,5.0,10.0,2020-04-11,2020-04-20,,released
+92,male,1956.0,China,Beijing,Family cluster,overseas inflow,3,71.0,64.0,2020-05-30,2020-06-14,,released
+93,female,2009.0,South Korea,Seoul,,visit to Wuhan,1,31.0,9.0,2020-05-06,2020-05-30,,released
+94,female,1958.0,Italy,Turin,Community cluster,hospital visit,3,39.0,8.0,2020-06-08,2020-07-14,,released
+95,male,1997.0,China,Shenzhen,,overseas inflow,3,,1.0,2020-03-20,,,isolated
+96,male,1978.0,Japan,Yokohama,,visit to Wuhan,1,1.0,,2020-04-20,2020-05-16,,released
+97,male,1945.0,South Korea,Gwangju,Itaewon Club,contact with patient,2,58.0,0.0,2020-06-27,2020-07-26,,released
+98,male,2000.0,South Korea,Gwangju,Community cluster,visit to Wuhan,1,47.0,33.0,2020-05-16,2020-06-13,,released
+99,female,1957.0,South Korea,Gwangju,Hospital cluster,,2,,14.0,2020-02-02,,2020-02-21,deceased
+100,female,1970.0,South Korea,Seoul,Itaewon Club,visit to Wuhan,3,,14.0,2020-05-16,2020-05-31,,released
+101,female,1955.0,Italy,Rome,,overseas inflow,2,,0.0,2020-01-31,,,isolated
+102,male,1955.0,Germany,Munich,Shincheonji Church,unknown,2,72.0,7.0,2020-06-19,,2020-07-21,deceased
+103,female,1947.0,India,Delhi,Workplace cluster,contact with patient,1,,15.0,2020-06-03,2020-07-07,,released
+104,male,2003.0,South Korea,Busan,,contact with patient,1,,17.0,2020-06-12,,,isolated
+105,female,1972.0,India,Kolkata,,community spread,5,84.0,,2020-06-24,2020-07-14,,released
+106,female,1985.0,Japan,Yokohama,Shincheonji Church,community spread,1,35.0,25.0,2020-04-10,2020-05-08,,released
+107,female,2005.0,China,Shenzhen,Family cluster,workplace exposure,3,,40.0,2020-05-07,,,isolated
+108,male,1944.0,China,Shanghai,Shincheonji Church,workplace exposure,1,,22.0,2020-06-13,,2020-07-19,deceased
+109,female,1988.0,China,Shanghai,Shincheonji Church,community spread,1,11.0,13.0,2020-03-22,2020-04-24,,released
+110,male,1998.0,China,Shenzhen,,community spread,4,27.0,12.0,2020-06-28,,,isolated
+111,female,1940.0,Japan,Yokohama,Community cluster,unknown,2,,0.0,2020-01-25,,,isolated
+112,female,2008.0,South Korea,Busan,Workplace cluster,contact with patient,1,,20.0,2020-01-22,2020-02-22,,released
+113,male,1956.0,Japan,Osaka,,contact with patient,3,,8.0,2020-05-08,2020-05-27,,released
+114,female,1990.0,South Korea,Busan,,contact with patient,3,45.0,13.0,2020-05-11,2020-05-20,,released
+115,female,1978.0,China,Guangzhou,,workplace exposure,3,,10.0,2020-05-16,2020-06-01,,released
+116,male,1989.0,South Korea,Busan,,contact with patient,4,,25.0,2020-05-31,2020-06-25,,released
+117,female,2005.0,South Korea,Gwangju,Family cluster,overseas inflow,1,,3.0,2020-02-26,2020-03-25,,released
+118,male,1969.0,South Korea,Incheon,Family cluster,,1,79.0,8.0,2020-03-11,2020-03-31,,released
+119,female,1969.0,South Korea,Daegu,Family cluster,contact with patient,1,,,2020-05-31,,,isolated
+120,male,1968.0,Japan,Sapporo,Shincheonji Church,contact with patient,1,4.0,9.0,2020-06-12,2020-07-04,,released
+121,female,,South Korea,Gwangju,Family cluster,community spread,3,,9.0,2020-02-22,2020-03-08,,released
+122,male,1982.0,China,Wuhan,Itaewon Club,unknown,3,112.0,6.0,2020-05-09,2020-06-09,,released
+123,female,1994.0,Japan,Osaka,Shincheonji Church,visit to Wuhan,3,80.0,2.0,2020-05-16,2020-06-03,,released
+124,female,1995.0,Germany,Cologne,Hospital cluster,,1,,34.0,2020-06-22,,,isolated
+125,female,1971.0,Italy,Turin,Workplace cluster,hospital visit,1,,13.0,2020-03-10,2020-04-11,,released
+126,male,1960.0,China,Beijing,Family cluster,community spread,1,,6.0,2020-03-20,2020-04-21,,released
+127,female,1973.0,South Korea,Daegu,Shincheonji Church,community spread,2,,10.0,2020-03-04,2020-03-23,,released
+128,male,1965.0,USA,Houston,Family cluster,,1,121.0,9.0,2020-03-15,,2020-04-18,deceased
+129,female,2002.0,USA,Phoenix,Community cluster,contact with patient,1,48.0,0.0,2020-02-14,2020-02-25,,released
+130,male,1991.0,South Korea,Daegu,Community cluster,unknown,1,,,2020-02-02,,2020-03-03,deceased
+131,female,1967.0,Germany,Hamburg,,community spread,3,78.0,9.0,2020-05-07,,2020-06-06,deceased
+132,male,1953.0,South Korea,Busan,Shincheonji Church,unknown,1,56.0,2.0,2020-01-22,,,isolated
+133,male,1962.0,South Korea,Incheon,,,3,107.0,11.0,2020-02-06,,2020-03-16,deceased
+134,female,1954.0,South Korea,Gwangju,Family cluster,,1,,,2020-02-27,,2020-03-19,deceased
+135,female,1983.0,Germany,Munich,,contact with patient,4,25.0,33.0,2020-02-13,2020-02-27,,released
+136,male,1949.0,China,Beijing,Community cluster,community spread,2,,15.0,2020-06-13,,2020-07-09,deceased
+137,male,1973.0,South Korea,Gwangju,Community cluster,contact with patient,1,111.0,20.0,2020-05-11,2020-06-01,,released
+138,male,1945.0,USA,Houston,Itaewon Club,contact with patient,1,,14.0,2020-03-18,,,isolated
+139,female,2009.0,India,Bangalore,Workplace cluster,workplace exposure,1,121.0,,2020-06-17,2020-07-11,,released
+140,male,2009.0,South Korea,Incheon,,hospital visit,2,,4.0,2020-01-23,,2020-02-26,deceased
+141,female,2001.0,China,Shanghai,Workplace cluster,overseas inflow,1,,24.0,2020-06-19,,2020-07-02,deceased
+142,female,1942.0,South Korea,Seoul,,unknown,2,31.0,7.0,2020-02-24,,2020-03-23,deceased
+143,female,1945.0,South Korea,Gwangju,Itaewon Club,overseas inflow,2,,12.0,2020-04-03,2020-05-01,,released
+144,male,2001.0,South Korea,Gwangju,Itaewon Club,overseas inflow,1,,11.0,2020-02-14,2020-03-09,,released
+145,female,1984.0,Germany,Hamburg,Travel group,contact with patient,5,44.0,3.0,2020-06-21,2020-07-18,,released
+146,male,1959.0,China,Wuhan,Travel group,workplace exposure,2,,11.0,2020-01-20,2020-02-20,,released
+147,male,,Japan,Osaka,Itaewon Club,,3,38.0,13.0,2020-06-06,,,isolated
+148,female,1942.0,China,Guangzhou,,,2,134.0,,2020-01-29,,2020-02-07,deceased
+149,female,1962.0,China,Shanghai,Workplace cluster,workplace exposure,2,138.0,69.0,2020-02-01,,,isolated
+150,female,1979.0,South Korea,Busan,,contact with patient,1,130.0,1.0,2020-03-22,,,isolated
+151,female,1956.0,South Korea,Gwangju,,community spread,1,9.0,13.0,2020-06-19,,2020-07-28,deceased
+152,female,1988.0,Italy,Naples,,unknown,1,69.0,26.0,2020-04-06,,,isolated
+153,male,1948.0,Japan,Tokyo,Itaewon Club,,1,76.0,7.0,2020-01-20,,2020-02-15,deceased
+154,female,1999.0,China,Beijing,Community cluster,unknown,1,64.0,22.0,2020-01-30,,,isolated
+155,male,1953.0,Italy,Milan,,overseas inflow,3,,2.0,2020-01-24,2020-02-29,,released
+156,male,1943.0,South Korea,Gwangju,Hospital cluster,community spread,4,89.0,31.0,2020-04-17,,2020-05-09,deceased
+157,female,1979.0,South Korea,Seoul,,contact with patient,3,72.0,8.0,2020-02-02,2020-03-07,,released
+158,female,1977.0,USA,Phoenix,Hospital cluster,contact with patient,2,,20.0,2020-06-10,2020-06-21,,released
+159,female,2005.0,Germany,Hamburg,Community cluster,,2,53.0,,2020-02-27,,,isolated
+160,female,1990.0,India,Bangalore,Workplace cluster,overseas inflow,1,,6.0,2020-03-01,2020-03-26,,released
+161,male,1954.0,USA,Phoenix,Workplace cluster,hospital visit,1,111.0,,2020-06-22,2020-07-15,,released
+162,male,1972.0,Japan,Osaka,Itaewon Club,contact with patient,4,86.0,,2020-01-24,2020-02-16,,released
+163,female,1977.0,South Korea,Incheon,Community cluster,,1,,1.0,2020-05-07,2020-06-09,,released
+164,male,1944.0,South Korea,Daegu,,unknown,2,,,2020-04-04,2020-05-05,,released
+165,female,1941.0,China,Guangzhou,Family cluster,overseas inflow,4,155.0,15.0,2020-02-24,,2020-03-25,deceased
+166,male,1982.0,Germany,Frankfurt,,community spread,3,,6.0,2020-01-30,,,isolated
+167,female,1977.0,USA,Los Angeles,,overseas inflow,1,,7.0,2020-03-06,,,isolated
+168,male,1985.0,South Korea,Seoul,Hospital cluster,contact with patient,1,,2.0,2020-06-08,2020-06-30,,released
+169,male,1999.0,China,Shanghai,Travel group,contact with patient,4,100.0,37.0,2020-05-31,,,isolated
+170,male,1976.0,China,Shanghai,Community cluster,visit to Wuhan,4,,15.0,2020-04-20,2020-05-09,,released
+171,female,1990.0,India,Chennai,Hospital cluster,contact with patient,1,29.0,,2020-02-29,2020-03-26,,released
+172,female,1975.0,Germany,Cologne,Hospital cluster,community spread,1,,6.0,2020-03-14,2020-04-11,,released
+173,male,1979.0,South Korea,Incheon,Hospital cluster,community spread,2,,7.0,2020-03-12,,,isolated
+174,female,1948.0,China,Wuhan,,contact with patient,1,,0.0,2020-02-23,,2020-03-23,deceased
+175,male,1977.0,Japan,Yokohama,Family cluster,overseas inflow,2,130.0,9.0,2020-06-29,2020-07-24,,released
+176,female,1990.0,Italy,Naples,,contact with patient,1,,12.0,2020-04-16,2020-04-23,,released
+177,male,1988.0,China,Guangzhou,Hospital cluster,community spread,1,29.0,13.0,2020-06-17,,,isolated
+178,female,,South Korea,Gwangju,Workplace cluster,,4,,3.0,2020-03-08,,2020-03-19,deceased
+179,male,1988.0,USA,Los Angeles,Workplace cluster,visit to Wuhan,1,,8.0,2020-03-22,2020-04-13,,released
+180,female,1952.0,South Korea,Gwangju,Workplace cluster,community spread,1,179.0,3.0,2020-03-21,2020-04-24,,released
+181,male,1984.0,South Korea,Seoul,,community spread,1,30.0,27.0,2020-02-07,2020-03-06,,released
+182,male,2005.0,South Korea,Seoul,Shincheonji Church,community spread,4,,,2020-03-22,2020-03-28,,released
+183,female,1940.0,USA,Chicago,,community spread,4,,29.0,2020-05-01,,2020-05-08,deceased
+184,female,1971.0,South Korea,Seoul,Itaewon Club,,1,,4.0,2020-05-08,,,isolated
+185,female,1973.0,Italy,Naples,Community cluster,contact with patient,1,124.0,24.0,2020-03-14,2020-04-11,,released
+186,male,,China,Shanghai,Family cluster,visit to Wuhan,2,,3.0,2020-03-31,,,isolated
+187,female,1993.0,USA,Houston,Family cluster,overseas inflow,1,67.0,,2020-04-20,,,isolated
+188,male,1947.0,South Korea,Busan,,overseas inflow,3,,,2020-04-16,2020-05-21,,released
+189,female,1971.0,South Korea,Seoul,Itaewon Club,contact with patient,2,120.0,24.0,2020-06-11,2020-06-21,,released
+190,male,1946.0,South Korea,Incheon,Travel group,unknown,3,,,2020-06-18,2020-07-25,,released
+191,male,1958.0,South Korea,Daegu,Family cluster,overseas inflow,2,,3.0,2020-02-24,,2020-03-28,deceased
+192,male,1999.0,China,Guangzhou,Family cluster,contact with patient,2,82.0,33.0,2020-03-06,2020-03-13,,released
+193,male,1941.0,China,Beijing,,workplace exposure,5,119.0,4.0,2020-01-24,,,isolated
+194,female,1976.0,China,Shenzhen,Community cluster,contact with patient,5,,22.0,2020-06-04,2020-06-13,,released
+195,female,1992.0,USA,New York,Community cluster,unknown,3,172.0,3.0,2020-04-14,2020-05-04,,released
+196,female,1953.0,South Korea,Gwangju,Workplace cluster,overseas inflow,2,9.0,11.0,2020-02-13,,,isolated
+197,male,1961.0,South Korea,Busan,Travel group,community spread,1,,2.0,2020-02-17,,,isolated
+198,male,1976.0,South Korea,Daegu,Family cluster,contact with patient,3,,25.0,2020-05-26,2020-06-26,,released
+199,male,1981.0,China,Shanghai,,overseas inflow,5,,10.0,2020-02-22,,,isolated
+200,female,1956.0,China,Guangzhou,Family cluster,unknown,2,,15.0,2020-05-20,,2020-06-05,deceased
+201,male,1966.0,Italy,Milan,Travel group,community spread,2,57.0,4.0,2020-04-26,,2020-05-12,deceased
+202,female,1992.0,China,Shenzhen,Family cluster,hospital visit,2,199.0,12.0,2020-06-12,,,isolated
+203,male,1965.0,USA,Phoenix,Itaewon Club,contact with patient,1,190.0,10.0,2020-03-23,,,isolated
+204,female,1941.0,Japan,Yokohama,,overseas inflow,2,,20.0,2020-03-10,,2020-04-09,deceased
+205,male,1968.0,South Korea,Seoul,Family cluster,contact with patient,2,149.0,27.0,2020-01-30,2020-02-12,,released
+206,male,1993.0,Japan,Nagoya,Community cluster,contact with patient,1,98.0,7.0,2020-06-19,,,isolated
+207,female,1961.0,China,Guangzhou,Itaewon Club,overseas inflow,3,,9.0,2020-02-24,,,isolated
+208,female,1959.0,South Korea,Incheon,Workplace cluster,community spread,3,81.0,10.0,2020-05-07,2020-06-05,,released
+209,male,1965.0,USA,Houston,,community spread,5,,1.0,2020-02-28,,,isolated
+210,male,1956.0,China,Wuhan,,unknown,1,129.0,10.0,2020-05-02,,,isolated
+211,male,1981.0,Japan,Sapporo,,contact with patient,2,25.0,4.0,2020-05-29,2020-06-26,,released
+212,male,1951.0,South Korea,Incheon,,group gathering,5,,5.0,2020-03-08,2020-04-14,,released
+213,female,1996.0,China,Shenzhen,Workplace cluster,community spread,2,55.0,,2020-01-31,2020-02-23,,released
+214,female,1960.0,China,Guangzhou,,contact with patient,1,,16.0,2020-05-16,2020-06-17,,released
+215,male,2009.0,Germany,Munich,Family cluster,overseas inflow,1,200.0,4.0,2020-04-17,2020-05-06,,released
+216,male,1962.0,South Korea,Incheon,Family cluster,visit to Wuhan,4,,12.0,2020-06-02,2020-07-01,,released
+217,female,1946.0,South Korea,Daegu,Family cluster,visit to Wuhan,1,,3.0,2020-03-31,,2020-04-27,deceased
+218,male,1978.0,China,Wuhan,Shincheonji Church,unknown,1,,11.0,2020-05-01,2020-05-23,,released
+219,male,1999.0,Germany,Frankfurt,Family cluster,community spread,2,,1.0,2020-02-25,,,isolated
+220,male,1982.0,Japan,Osaka,Family cluster,visit to Wuhan,2,,8.0,2020-05-06,,,isolated
+221,male,1978.0,South Korea,Seoul,Family cluster,contact with patient,1,15.0,24.0,2020-01-23,2020-02-27,,released
+222,female,1964.0,USA,New York,Hospital cluster,unknown,2,141.0,14.0,2020-02-04,,,isolated
+223,male,1981.0,China,Wuhan,Workplace cluster,contact with patient,2,,3.0,2020-03-14,,2020-04-22,deceased
+224,female,1981.0,China,Beijing,Shincheonji Church,unknown,5,,,2020-02-01,2020-02-24,,released
+225,female,1978.0,Japan,Sapporo,Shincheonji Church,unknown,2,46.0,6.0,2020-03-21,2020-04-20,,released
+226,male,1996.0,Germany,Munich,Family cluster,community spread,1,,31.0,2020-05-19,2020-06-03,,released
+227,male,1944.0,China,Shenzhen,Itaewon Club,visit to Wuhan,2,,4.0,2020-01-22,,2020-02-09,deceased
+228,female,1969.0,South Korea,Busan,,unknown,4,,18.0,2020-02-25,2020-03-22,,released
+229,male,2004.0,China,Shenzhen,Family cluster,overseas inflow,2,,65.0,2020-04-01,2020-04-26,,released
+230,male,1951.0,South Korea,Seoul,,contact with patient,2,187.0,,2020-03-20,2020-04-08,,released
+231,female,1982.0,South Korea,Busan,,overseas inflow,3,,8.0,2020-03-22,2020-04-15,,released
+232,male,1964.0,Germany,Berlin,Family cluster,,4,199.0,70.0,2020-03-18,,,isolated
+233,male,,China,Shenzhen,,workplace exposure,5,,15.0,2020-05-15,,,isolated
+234,female,1996.0,Japan,Tokyo,,workplace exposure,1,218.0,0.0,2020-01-22,,,isolated
+235,male,1945.0,Germany,Munich,,unknown,1,,0.0,2020-03-06,,,isolated
+236,male,1988.0,China,Guangzhou,Community cluster,visit to Wuhan,2,9.0,39.0,2020-05-20,2020-06-13,,released
+237,female,2000.0,China,Shanghai,,contact with patient,4,,7.0,2020-04-10,2020-05-04,,released
+238,female,1952.0,Germany,Munich,Shincheonji Church,overseas inflow,2,,20.0,2020-04-17,,2020-04-30,deceased
+239,female,2007.0,South Korea,Busan,Community cluster,workplace exposure,1,,,2020-01-30,2020-02-12,,released
+240,male,1995.0,South Korea,Seoul,Shincheonji Church,unknown,1,,4.0,2020-02-17,,,isolated
+241,male,1948.0,Japan,Yokohama,Hospital cluster,group gathering,1,,,2020-04-04,,,isolated
+242,male,1981.0,South Korea,Incheon,,,4,9.0,5.0,2020-02-13,2020-02-23,,released
+243,male,1977.0,South Korea,Incheon,Community cluster,hospital visit,1,,17.0,2020-04-18,2020-05-18,,released
+244,female,2009.0,South Korea,Gwangju,,contact with patient,5,,3.0,2020-02-16,,,isolated
+245,female,2008.0,China,Beijing,,,2,,28.0,2020-02-28,,,isolated
+246,male,1984.0,Germany,Berlin,,contact with patient,1,,10.0,2020-05-13,,2020-05-20,deceased
+247,male,1995.0,South Korea,Gwangju,,contact with patient,3,40.0,16.0,2020-04-19,2020-05-09,,released
+248,male,1958.0,USA,Houston,Shincheonji Church,community spread,1,,16.0,2020-04-25,2020-05-25,,released
+249,male,1980.0,USA,Chicago,Shincheonji Church,unknown,4,13.0,,2020-04-17,2020-05-20,,released
+250,female,1977.0,Germany,Hamburg,Family cluster,unknown,2,,2.0,2020-03-04,2020-04-06,,released
+251,female,1970.0,Japan,Osaka,Hospital cluster,unknown,2,23.0,0.0,2020-06-27,2020-07-20,,released
+252,male,1941.0,Germany,Cologne,Hospital cluster,overseas inflow,5,,21.0,2020-01-31,2020-02-27,,released
+253,female,2005.0,South Korea,Seoul,Community cluster,contact with patient,5,,1.0,2020-06-22,,2020-07-13,deceased
+254,male,1999.0,South Korea,Busan,,community spread,1,,11.0,2020-03-29,2020-04-23,,released
+255,female,2002.0,China,Guangzhou,Itaewon Club,contact with patient,2,,15.0,2020-02-25,2020-03-28,,released
+256,male,2007.0,China,Guangzhou,Family cluster,contact with patient,1,,17.0,2020-03-27,,2020-04-27,deceased
+257,female,2003.0,South Korea,Seoul,Community cluster,contact with patient,5,17.0,22.0,2020-06-12,,,isolated
+258,male,1949.0,China,Shenzhen,Shincheonji Church,unknown,1,193.0,0.0,2020-05-18,2020-06-24,,released
+259,male,1946.0,South Korea,Daegu,Family cluster,workplace exposure,2,,0.0,2020-06-01,2020-07-03,,released
+260,male,1971.0,China,Guangzhou,Family cluster,overseas inflow,2,58.0,0.0,2020-02-17,2020-02-28,,released
+261,male,1978.0,South Korea,Daegu,Travel group,unknown,2,,5.0,2020-02-20,,,isolated
+262,female,1941.0,Japan,Osaka,Workplace cluster,overseas inflow,1,,17.0,2020-02-10,,2020-02-25,deceased
+263,female,1966.0,South Korea,Busan,Shincheonji Church,workplace exposure,3,,45.0,2020-04-20,2020-05-17,,released
+264,female,1986.0,China,Wuhan,,visit to Wuhan,2,84.0,,2020-05-29,2020-06-09,,released
+265,female,1973.0,South Korea,Busan,,contact with patient,2,,0.0,2020-02-13,2020-03-04,,released
+266,female,1957.0,South Korea,Incheon,Hospital cluster,community spread,2,,11.0,2020-03-19,2020-04-17,,released
+267,female,1989.0,India,Mumbai,Shincheonji Church,unknown,4,199.0,14.0,2020-02-12,,,isolated
+268,male,1999.0,Germany,Munich,,contact with patient,5,,9.0,2020-02-05,2020-02-19,,released
+269,female,1948.0,India,Kolkata,Shincheonji Church,hospital visit,3,,3.0,2020-03-22,,2020-04-17,deceased
+270,male,1941.0,South Korea,Busan,Shincheonji Church,unknown,1,72.0,5.0,2020-03-31,2020-05-11,,released
+271,male,1977.0,India,Delhi,,overseas inflow,2,,16.0,2020-02-21,2020-03-05,,released
+272,male,,South Korea,Incheon,,visit to Wuhan,4,,9.0,2020-04-16,2020-05-03,,released
+273,male,1959.0,China,Beijing,Hospital cluster,community spread,2,,12.0,2020-06-27,,,isolated
+274,female,1941.0,Italy,Turin,Travel group,contact with patient,2,225.0,1.0,2020-06-25,2020-07-13,,released
+275,female,1965.0,South Korea,Seoul,Community cluster,overseas inflow,1,103.0,2.0,2020-05-01,,2020-05-31,deceased
+276,male,1985.0,China,Beijing,Community cluster,hospital visit,3,122.0,24.0,2020-05-04,,,isolated
+277,female,1983.0,China,Wuhan,Family cluster,community spread,5,,0.0,2020-01-25,,,isolated
+278,female,1971.0,China,Beijing,Hospital cluster,unknown,4,,18.0,2020-01-27,2020-02-18,,released
+279,female,2001.0,India,Delhi,Family cluster,overseas inflow,3,111.0,25.0,2020-01-26,,,isolated
+280,male,1943.0,Italy,Florence,,community spread,2,22.0,9.0,2020-01-22,,,isolated
+281,male,1980.0,South Korea,Busan,Itaewon Club,contact with patient,5,188.0,,2020-01-31,,,isolated
+282,female,1951.0,Japan,Tokyo,Travel group,overseas inflow,1,,30.0,2020-05-20,2020-06-27,,released
+283,female,,China,Guangzhou,,overseas inflow,1,,6.0,2020-06-03,,2020-07-06,deceased
+284,male,1992.0,Japan,Osaka,Itaewon Club,contact with patient,4,183.0,0.0,2020-03-03,2020-03-28,,released
+285,female,1998.0,China,Shenzhen,Family cluster,community spread,1,,1.0,2020-02-23,,,isolated
+286,female,2000.0,South Korea,Busan,Travel group,unknown,1,,8.0,2020-04-25,2020-05-02,,released
+287,female,1988.0,USA,Phoenix,Community cluster,visit to Wuhan,5,,19.0,2020-02-12,2020-03-13,,released
+288,female,1959.0,India,Delhi,Family cluster,community spread,2,152.0,11.0,2020-04-24,2020-05-20,,released
+289,male,1975.0,China,Shenzhen,Workplace cluster,contact with patient,1,,19.0,2020-03-25,2020-04-18,,released
+290,female,1981.0,South Korea,Seoul,Family cluster,community spread,4,243.0,13.0,2020-05-23,2020-06-15,,released
+291,male,1942.0,Germany,Cologne,Community cluster,visit to Wuhan,3,,9.0,2020-02-09,,,isolated
+292,male,1954.0,Italy,Naples,Shincheonji Church,,1,,2.0,2020-01-27,,,isolated
+293,female,1981.0,Italy,Florence,,contact with patient,3,14.0,53.0,2020-05-17,2020-05-30,,released
+294,female,2001.0,USA,Los Angeles,,contact with patient,2,,13.0,2020-04-12,,,isolated
+295,female,1941.0,South Korea,Incheon,Workplace cluster,unknown,2,,2.0,2020-05-21,,,isolated
+296,male,1967.0,India,Kolkata,,unknown,2,,29.0,2020-01-24,,,isolated
+297,male,2004.0,China,Guangzhou,Shincheonji Church,contact with patient,3,,52.0,2020-03-06,,2020-04-10,deceased
+298,female,1950.0,China,Shanghai,Travel group,workplace exposure,1,,,2020-02-02,2020-03-10,,released
+299,male,1949.0,Italy,Turin,Itaewon Club,contact with patient,5,,,2020-01-27,,,isolated
+300,female,1982.0,Italy,Florence,Family cluster,contact with patient,2,1.0,4.0,2020-05-16,2020-06-17,,released
+301,female,1986.0,India,Bangalore,Shincheonji Church,unknown,1,,9.0,2020-05-18,2020-06-01,,released
+302,male,1995.0,South Korea,Busan,Itaewon Club,overseas inflow,3,156.0,29.0,2020-06-01,2020-06-17,,released
+303,male,1941.0,India,Mumbai,,unknown,1,,41.0,2020-02-17,,,isolated
+304,male,1940.0,Japan,Nagoya,Community cluster,unknown,2,,,2020-03-18,2020-04-13,,released
+305,female,1972.0,China,Guangzhou,Hospital cluster,overseas inflow,2,,0.0,2020-02-08,,2020-03-07,deceased
+306,female,1982.0,USA,Phoenix,Hospital cluster,hospital visit,3,,45.0,2020-03-09,2020-03-27,,released
+307,male,1989.0,China,Shanghai,Travel group,unknown,3,294.0,2.0,2020-05-26,,2020-06-15,deceased
+308,female,1989.0,USA,Phoenix,Community cluster,contact with patient,1,,19.0,2020-01-27,2020-02-11,,released
+309,male,1940.0,India,Bangalore,,contact with patient,2,264.0,2.0,2020-04-30,2020-05-25,,released
+310,female,,South Korea,Daegu,Family cluster,community spread,1,26.0,30.0,2020-05-11,,2020-05-27,deceased
+311,female,1985.0,South Korea,Incheon,,unknown,4,289.0,13.0,2020-02-19,2020-03-13,,released
+312,male,1953.0,Germany,Berlin,Family cluster,contact with patient,1,,,2020-05-03,2020-05-21,,released
+313,female,1987.0,China,Beijing,,visit to Wuhan,4,,22.0,2020-04-05,2020-04-21,,released
+314,male,2007.0,USA,Chicago,,community spread,5,,7.0,2020-05-30,2020-06-13,,released
+315,female,1952.0,China,Shanghai,,contact with patient,3,279.0,,2020-04-03,,2020-04-08,deceased
+316,male,1993.0,Germany,Hamburg,Family cluster,overseas inflow,3,,5.0,2020-03-24,2020-04-10,,released
+317,female,1954.0,China,Shanghai,,hospital visit,1,,11.0,2020-06-28,2020-07-25,,released
+318,male,1950.0,Italy,Turin,Community cluster,unknown,1,110.0,15.0,2020-01-28,,2020-02-04,deceased
+319,male,1965.0,South Korea,Busan,,unknown,2,,28.0,2020-06-23,2020-08-01,,released
+320,male,1965.0,China,Shenzhen,,visit to Wuhan,3,,,2020-03-07,2020-03-25,,released
+321,male,1982.0,South Korea,Incheon,Workplace cluster,overseas inflow,3,,18.0,2020-05-21,2020-06-04,,released
+322,male,1960.0,South Korea,Daegu,Itaewon Club,workplace exposure,1,,0.0,2020-03-06,2020-04-10,,released
+323,female,1990.0,South Korea,Gwangju,Hospital cluster,contact with patient,1,271.0,3.0,2020-06-08,2020-07-07,,released
+324,female,1958.0,Japan,Tokyo,Hospital cluster,contact with patient,1,,2.0,2020-05-15,,,isolated
+325,female,1991.0,Japan,Osaka,Community cluster,contact with patient,2,27.0,39.0,2020-06-23,2020-06-29,,released
+326,female,1969.0,South Korea,Busan,,unknown,2,146.0,7.0,2020-04-05,2020-04-21,,released
+327,female,1946.0,China,Wuhan,,contact with patient,2,108.0,3.0,2020-06-08,2020-07-07,,released
+328,male,2000.0,Italy,Florence,,,3,298.0,37.0,2020-04-12,2020-04-20,,released
+329,male,1946.0,China,Beijing,Itaewon Club,hospital visit,2,,11.0,2020-05-18,,,isolated
+330,male,1984.0,USA,Los Angeles,,overseas inflow,1,,45.0,2020-05-17,2020-06-15,,released
+331,female,1948.0,South Korea,Busan,Workplace cluster,,3,26.0,3.0,2020-01-29,,,isolated
+332,female,1981.0,USA,Chicago,Community cluster,community spread,2,72.0,22.0,2020-03-08,2020-03-21,,released
+333,male,2007.0,China,Shanghai,,unknown,1,50.0,19.0,2020-04-28,2020-05-08,,released
+334,female,1975.0,South Korea,Busan,Community cluster,contact with patient,2,,,2020-03-08,2020-03-22,,released
+335,male,1972.0,Japan,Nagoya,Itaewon Club,visit to Wuhan,1,,,2020-06-17,2020-07-11,,released
+336,female,1971.0,Japan,Sapporo,,community spread,4,11.0,3.0,2020-04-06,2020-04-28,,released
+337,female,1996.0,Japan,Sapporo,Itaewon Club,unknown,1,,2.0,2020-03-23,,,isolated
+338,male,1974.0,South Korea,Busan,,community spread,4,263.0,17.0,2020-03-26,2020-04-20,,released
+339,male,,South Korea,Busan,,group gathering,2,,25.0,2020-03-27,,,isolated
+340,female,1981.0,South Korea,Incheon,Family cluster,unknown,1,,4.0,2020-02-24,2020-03-10,,released
+341,female,1975.0,South Korea,Seoul,Workplace cluster,unknown,3,,5.0,2020-05-21,2020-06-04,,released
+342,female,1988.0,India,Bangalore,Community cluster,contact with patient,2,316.0,1.0,2020-01-24,,2020-02-24,deceased
+343,male,1971.0,China,Shenzhen,,overseas inflow,5,149.0,4.0,2020-03-09,2020-03-23,,released
+344,male,1983.0,South Korea,Gwangju,Itaewon Club,,1,,,2020-03-29,,2020-04-04,deceased
+345,female,1983.0,South Korea,Daegu,,contact with patient,1,,6.0,2020-02-23,,2020-04-01,deceased
+346,male,1969.0,Germany,Munich,,community spread,2,,0.0,2020-03-03,,2020-03-12,deceased
+347,male,1970.0,Japan,Tokyo,Shincheonji Church,overseas inflow,2,,3.0,2020-05-04,2020-06-05,,released
+348,male,1951.0,India,Mumbai,Family cluster,group gathering,2,136.0,23.0,2020-06-11,,2020-07-15,deceased
+349,male,1962.0,South Korea,Incheon,Family cluster,community spread,2,348.0,54.0,2020-05-16,2020-06-08,,released
+350,female,2004.0,India,Chennai,,community spread,3,,16.0,2020-04-12,2020-04-26,,released
+351,male,1971.0,China,Beijing,Family cluster,community spread,1,161.0,14.0,2020-02-26,2020-03-26,,released
+352,female,1953.0,India,Bangalore,Family cluster,visit to Wuhan,4,292.0,5.0,2020-05-12,2020-06-08,,released
+353,male,2004.0,China,Beijing,Hospital cluster,contact with patient,1,331.0,26.0,2020-06-18,2020-06-27,,released
+354,male,1994.0,India,Chennai,,community spread,3,,37.0,2020-06-10,2020-07-02,,released
+355,female,1951.0,China,Shenzhen,Shincheonji Church,contact with patient,1,,7.0,2020-04-10,,,isolated
+356,male,1984.0,China,Wuhan,Shincheonji Church,community spread,2,,16.0,2020-06-25,2020-07-20,,released
+357,female,1945.0,South Korea,Incheon,Workplace cluster,workplace exposure,1,,23.0,2020-02-02,2020-02-29,,released
+358,male,1959.0,Japan,Sapporo,,community spread,3,256.0,40.0,2020-02-13,,,isolated
+359,female,1993.0,USA,Los Angeles,,overseas inflow,1,289.0,38.0,2020-02-02,2020-02-07,,released
+360,male,1993.0,South Korea,Daegu,,overseas inflow,2,238.0,2.0,2020-05-29,2020-06-03,,released
+361,female,1947.0,South Korea,Gwangju,,contact with patient,2,,3.0,2020-01-31,2020-03-01,,released
+362,male,1970.0,China,Shanghai,Community cluster,overseas inflow,5,,31.0,2020-03-19,,,isolated
+363,male,2002.0,South Korea,Busan,Community cluster,contact with patient,2,160.0,3.0,2020-05-28,2020-06-25,,released
+364,female,1941.0,China,Beijing,Community cluster,hospital visit,1,,,2020-06-26,,2020-07-15,deceased
+365,male,1948.0,Germany,Frankfurt,Workplace cluster,community spread,1,,1.0,2020-06-23,,2020-07-04,deceased
+366,female,1955.0,China,Beijing,Itaewon Club,,2,,14.0,2020-01-23,,2020-02-13,deceased
+367,female,1991.0,China,Shenzhen,,group gathering,2,,14.0,2020-05-22,,,isolated
+368,female,,China,Shenzhen,,contact with patient,1,,19.0,2020-05-14,2020-05-31,,released
+369,male,1946.0,China,Guangzhou,,,2,155.0,8.0,2020-02-02,,,isolated
+370,male,1944.0,China,Beijing,Hospital cluster,overseas inflow,2,183.0,8.0,2020-06-16,,2020-07-05,deceased
+371,male,1960.0,China,Shenzhen,Community cluster,unknown,2,,17.0,2020-05-18,,,isolated
+372,male,1978.0,Japan,Sapporo,Hospital cluster,,3,65.0,5.0,2020-04-10,2020-04-24,,released
+373,female,1999.0,South Korea,Incheon,Shincheonji Church,unknown,1,,10.0,2020-05-15,2020-05-26,,released
+374,male,,China,Beijing,Workplace cluster,visit to Wuhan,3,,4.0,2020-04-10,2020-04-30,,released
+375,male,1968.0,China,Guangzhou,Workplace cluster,contact with patient,5,,23.0,2020-06-08,,,isolated
+376,female,2003.0,Germany,Munich,Hospital cluster,community spread,1,,16.0,2020-05-27,2020-06-07,,released
+377,male,1999.0,South Korea,Incheon,Travel group,contact with patient,1,48.0,4.0,2020-01-29,2020-02-28,,released
+378,male,1973.0,China,Wuhan,,contact with patient,2,264.0,,2020-04-07,,2020-04-28,deceased
+379,male,1999.0,South Korea,Busan,,contact with patient,2,343.0,10.0,2020-03-28,2020-04-13,,released
+380,male,2004.0,China,Guangzhou,Hospital cluster,community spread,2,87.0,17.0,2020-04-05,2020-04-19,,released
+381,male,1990.0,South Korea,Busan,Workplace cluster,overseas inflow,3,152.0,0.0,2020-06-15,,,isolated
+382,female,1960.0,USA,Los Angeles,Hospital cluster,contact with patient,1,232.0,6.0,2020-05-08,,,isolated
+383,female,1950.0,South Korea,Gwangju,Itaewon Club,community spread,1,,16.0,2020-02-16,2020-03-22,,released
+384,female,1997.0,India,Kolkata,Family cluster,,2,,11.0,2020-04-24,2020-05-10,,released
+385,male,1964.0,China,Wuhan,,,3,329.0,7.0,2020-03-08,,,isolated
+386,female,1975.0,South Korea,Busan,Workplace cluster,workplace exposure,1,,4.0,2020-05-03,2020-05-20,,released
+387,female,2001.0,India,Kolkata,,overseas inflow,2,255.0,51.0,2020-06-16,2020-06-30,,released
+388,female,1955.0,Germany,Hamburg,Family cluster,community spread,5,288.0,14.0,2020-01-30,,,isolated
+389,female,1949.0,USA,Chicago,Shincheonji Church,overseas inflow,2,271.0,,2020-06-13,2020-07-29,,released
+390,male,1964.0,China,Beijing,,contact with patient,1,,11.0,2020-05-12,,,isolated
+391,male,1961.0,South Korea,Daegu,,hospital visit,1,213.0,16.0,2020-05-11,2020-06-18,,released
+392,female,1978.0,South Korea,Gwangju,Shincheonji Church,unknown,1,268.0,37.0,2020-02-06,,,isolated
+393,female,1960.0,China,Wuhan,Community cluster,,1,,57.0,2020-03-05,,,isolated
+394,female,1946.0,China,Beijing,,contact with patient,2,151.0,,2020-04-14,,2020-05-10,deceased
+395,male,1961.0,South Korea,Seoul,Hospital cluster,overseas inflow,3,348.0,0.0,2020-01-21,2020-02-23,,released
+396,male,1991.0,China,Shenzhen,Hospital cluster,contact with patient,2,,50.0,2020-06-18,2020-07-06,,released
+397,female,2000.0,China,Shanghai,,contact with patient,1,,10.0,2020-05-16,2020-06-15,,released
+398,female,1962.0,South Korea,Busan,Itaewon Club,contact with patient,1,,30.0,2020-05-09,2020-05-27,,released
+399,male,1955.0,China,Wuhan,Hospital cluster,contact with patient,2,72.0,4.0,2020-01-24,,,isolated
+400,male,1942.0,India,Mumbai,Hospital cluster,overseas inflow,4,,1.0,2020-03-23,2020-04-18,,released
+401,male,1949.0,South Korea,Daegu,,community spread,4,384.0,25.0,2020-06-22,2020-07-15,,released
+402,male,1975.0,Italy,Turin,Hospital cluster,hospital visit,2,,28.0,2020-03-17,,2020-04-02,deceased
+403,female,1953.0,China,Guangzhou,Family cluster,unknown,1,121.0,47.0,2020-05-19,2020-06-23,,released
+404,female,1955.0,Italy,Rome,Itaewon Club,group gathering,4,,,2020-03-29,,2020-04-21,deceased
+405,male,1997.0,China,Shenzhen,Family cluster,contact with patient,5,132.0,7.0,2020-05-30,2020-06-22,,released
+406,male,1965.0,China,Shenzhen,Community cluster,group gathering,2,,,2020-03-13,,,isolated
+407,male,1960.0,China,Beijing,,unknown,3,202.0,14.0,2020-01-23,2020-02-22,,released
+408,male,1959.0,USA,New York,Community cluster,contact with patient,1,,13.0,2020-01-23,,,isolated
+409,female,1953.0,South Korea,Gwangju,,overseas inflow,2,,1.0,2020-04-08,2020-05-17,,released
+410,male,1963.0,Italy,Turin,,contact with patient,2,,13.0,2020-06-14,2020-07-17,,released
+411,female,1988.0,Italy,Milan,,overseas inflow,3,319.0,1.0,2020-06-17,2020-07-08,,released
+412,male,1958.0,China,Guangzhou,Workplace cluster,overseas inflow,4,,2.0,2020-05-11,2020-06-17,,released
+413,male,1957.0,South Korea,Incheon,Workplace cluster,overseas inflow,1,319.0,,2020-03-06,2020-03-30,,released
+414,female,1972.0,South Korea,Gwangju,Family cluster,,3,,15.0,2020-06-15,2020-07-15,,released
+415,female,1986.0,South Korea,Daegu,,community spread,4,,7.0,2020-04-06,2020-04-25,,released
+416,female,1949.0,India,Kolkata,Shincheonji Church,community spread,1,50.0,2.0,2020-05-05,2020-06-05,,released
+417,male,2009.0,South Korea,Seoul,Hospital cluster,overseas inflow,1,,39.0,2020-03-10,2020-04-04,,released
+418,male,2003.0,China,Guangzhou,Hospital cluster,community spread,1,,8.0,2020-01-24,2020-01-30,,released
+419,male,2009.0,Italy,Naples,Shincheonji Church,community spread,2,,,2020-02-27,2020-03-22,,released
+420,female,2009.0,China,Wuhan,Itaewon Club,visit to Wuhan,2,,2.0,2020-03-19,2020-04-06,,released
+421,female,1999.0,India,Bangalore,Family cluster,group gathering,1,57.0,20.0,2020-06-19,,,isolated
+422,female,1975.0,South Korea,Daegu,Community cluster,contact with patient,2,,1.0,2020-05-06,2020-05-23,,released
+423,female,1974.0,India,Kolkata,Family cluster,group gathering,5,220.0,23.0,2020-06-05,,,isolated
+424,female,1955.0,China,Guangzhou,,,1,,,2020-03-29,,2020-04-11,deceased
+425,male,1984.0,USA,Houston,Shincheonji Church,overseas inflow,1,,0.0,2020-04-12,2020-05-05,,released
+426,female,1996.0,USA,New York,,community spread,1,,11.0,2020-06-28,2020-07-10,,released
+427,male,1971.0,Japan,Nagoya,Workplace cluster,contact with patient,2,248.0,,2020-06-10,,,isolated
+428,female,1987.0,Japan,Tokyo,Shincheonji Church,contact with patient,2,199.0,7.0,2020-06-21,2020-07-09,,released
+429,male,1953.0,Japan,Nagoya,,,1,313.0,10.0,2020-02-09,2020-03-16,,released
+430,female,1976.0,USA,Chicago,Family cluster,contact with patient,1,,,2020-04-17,2020-05-16,,released
+431,male,1951.0,South Korea,Incheon,Itaewon Club,unknown,2,425.0,0.0,2020-05-15,,2020-05-23,deceased
+432,male,1972.0,China,Shenzhen,Community cluster,contact with patient,1,,59.0,2020-03-20,2020-04-05,,released
+433,female,1978.0,South Korea,Daegu,Hospital cluster,community spread,1,,11.0,2020-04-26,2020-05-04,,released
+434,female,2009.0,South Korea,Gwangju,Workplace cluster,community spread,1,98.0,9.0,2020-04-13,2020-04-22,,released
+435,female,1990.0,Japan,Yokohama,Workplace cluster,community spread,1,,,2020-04-04,,,isolated
+436,female,1979.0,Japan,Yokohama,,contact with patient,1,,,2020-06-05,,,isolated
+437,female,2003.0,South Korea,Daegu,Workplace cluster,community spread,3,243.0,23.0,2020-02-20,,2020-03-02,deceased
+438,male,1960.0,India,Bangalore,Workplace cluster,unknown,4,20.0,11.0,2020-03-27,2020-05-01,,released
+439,female,1954.0,Japan,Osaka,Family cluster,community spread,2,,2.0,2020-04-07,,,isolated
+440,male,1953.0,China,Guangzhou,,overseas inflow,1,411.0,43.0,2020-03-17,2020-04-22,,released
+441,male,1981.0,India,Kolkata,Family cluster,unknown,1,227.0,1.0,2020-02-11,2020-03-08,,released
+442,female,1982.0,China,Wuhan,,visit to Wuhan,3,,8.0,2020-01-30,,,isolated
+443,male,1951.0,India,Bangalore,,contact with patient,3,74.0,1.0,2020-02-29,,2020-03-25,deceased
+444,female,,USA,Chicago,Shincheonji Church,visit to Wuhan,4,,,2020-05-02,2020-05-27,,released
+445,female,1951.0,India,Chennai,Family cluster,community spread,3,386.0,5.0,2020-05-29,,,isolated
+446,female,1942.0,USA,Los Angeles,Itaewon Club,,4,,4.0,2020-02-28,2020-03-22,,released
+447,male,1972.0,South Korea,Incheon,Community cluster,hospital visit,4,220.0,3.0,2020-01-27,2020-02-14,,released
+448,female,1943.0,Japan,Sapporo,Family cluster,overseas inflow,3,366.0,1.0,2020-02-20,,,isolated
+449,male,1948.0,Japan,Tokyo,Workplace cluster,contact with patient,3,12.0,,2020-05-17,2020-06-22,,released
+450,male,1940.0,India,Kolkata,,,1,,9.0,2020-02-09,,,isolated
+451,female,1969.0,China,Shanghai,,,1,269.0,5.0,2020-06-23,,,isolated
+452,female,1998.0,USA,Phoenix,Workplace cluster,visit to Wuhan,2,,,2020-03-28,,,isolated
+453,male,1964.0,India,Kolkata,Community cluster,contact with patient,2,,11.0,2020-02-13,2020-03-15,,released
+454,male,1948.0,China,Wuhan,,workplace exposure,2,,37.0,2020-06-01,,2020-06-24,deceased
+455,male,1999.0,South Korea,Daegu,Shincheonji Church,visit to Wuhan,1,,66.0,2020-05-06,2020-05-25,,released
+456,male,1942.0,China,Guangzhou,Shincheonji Church,overseas inflow,1,76.0,6.0,2020-02-09,,2020-03-12,deceased
+457,male,2001.0,South Korea,Gwangju,Community cluster,community spread,5,417.0,4.0,2020-02-22,,,isolated
+458,female,,China,Beijing,Workplace cluster,unknown,2,,8.0,2020-03-17,,,isolated
+459,male,1996.0,South Korea,Seoul,Hospital cluster,community spread,2,,,2020-06-17,2020-07-09,,released
+460,male,1954.0,Germany,Berlin,Family cluster,unknown,1,,15.0,2020-05-23,,,isolated
+461,male,1955.0,South Korea,Incheon,,community spread,1,418.0,5.0,2020-06-23,2020-07-28,,released
+462,male,1978.0,USA,Chicago,,unknown,1,,29.0,2020-05-22,2020-05-31,,released
+463,male,2002.0,Japan,Osaka,Hospital cluster,community spread,1,67.0,17.0,2020-06-20,2020-07-13,,released
+464,female,1977.0,USA,New York,,hospital visit,1,,3.0,2020-03-16,,,isolated
+465,female,1992.0,China,Guangzhou,Workplace cluster,unknown,3,,21.0,2020-06-12,2020-06-25,,released
+466,female,1945.0,China,Shanghai,Family cluster,overseas inflow,2,,0.0,2020-04-19,,2020-05-27,deceased
+467,male,1985.0,South Korea,Seoul,Community cluster,workplace exposure,2,,3.0,2020-03-31,,,isolated
+468,male,2001.0,South Korea,Busan,Workplace cluster,visit to Wuhan,5,,7.0,2020-04-06,2020-05-04,,released
+469,female,1964.0,Germany,Berlin,Family cluster,visit to Wuhan,1,,20.0,2020-06-21,2020-07-12,,released
+470,male,1990.0,India,Delhi,Workplace cluster,group gathering,1,,21.0,2020-02-16,2020-03-11,,released
+471,male,1984.0,South Korea,Seoul,Workplace cluster,group gathering,3,,14.0,2020-04-01,2020-05-08,,released
+472,male,1953.0,South Korea,Busan,Family cluster,overseas inflow,3,120.0,,2020-03-20,,2020-04-10,deceased
+473,male,1969.0,Japan,Yokohama,Itaewon Club,visit to Wuhan,1,265.0,0.0,2020-05-18,2020-06-20,,released
+474,female,1953.0,USA,New York,Itaewon Club,hospital visit,1,,1.0,2020-04-06,2020-05-03,,released
+475,female,1980.0,India,Delhi,Family cluster,contact with patient,1,120.0,,2020-02-04,,2020-03-08,deceased
+476,male,2001.0,Japan,Yokohama,Hospital cluster,contact with patient,1,,5.0,2020-01-31,,2020-03-10,deceased
+477,male,,China,Beijing,Community cluster,contact with patient,1,,23.0,2020-06-16,,2020-06-25,deceased
+478,female,1987.0,South Korea,Incheon,Shincheonji Church,contact with patient,2,276.0,3.0,2020-06-28,,,isolated
+479,male,2000.0,South Korea,Busan,Family cluster,unknown,2,393.0,16.0,2020-03-24,,,isolated
+480,male,1947.0,India,Delhi,Travel group,overseas inflow,1,301.0,17.0,2020-04-04,2020-05-17,,released
+481,female,1985.0,South Korea,Busan,Family cluster,community spread,5,,2.0,2020-06-14,2020-07-17,,released
+482,female,1990.0,South Korea,Daegu,,contact with patient,1,,13.0,2020-06-24,2020-07-15,,released
+483,male,1943.0,China,Shenzhen,,overseas inflow,5,311.0,10.0,2020-02-16,2020-03-10,,released
+484,male,2005.0,Italy,Florence,Family cluster,group gathering,4,,13.0,2020-05-03,2020-05-08,,released
+485,female,1977.0,China,Wuhan,Community cluster,overseas inflow,1,,33.0,2020-06-12,2020-07-06,,released
+486,male,2004.0,China,Shanghai,,contact with patient,2,,6.0,2020-04-27,2020-05-11,,released
+487,female,1953.0,India,Mumbai,Workplace cluster,hospital visit,1,291.0,8.0,2020-04-12,2020-05-15,,released
+488,male,1985.0,USA,New York,Workplace cluster,community spread,1,,,2020-03-02,,,isolated
+489,male,1959.0,China,Beijing,Itaewon Club,community spread,3,,5.0,2020-02-27,2020-04-03,,released
+490,male,1988.0,USA,Los Angeles,Hospital cluster,contact with patient,4,192.0,10.0,2020-05-05,2020-06-02,,released
+491,female,1976.0,China,Shanghai,Hospital cluster,unknown,4,,14.0,2020-04-16,,,isolated
+492,male,1960.0,South Korea,Daegu,,contact with patient,1,,31.0,2020-02-29,,,isolated
+493,male,1978.0,China,Guangzhou,Hospital cluster,overseas inflow,2,397.0,16.0,2020-06-14,2020-07-06,,released
+494,female,1985.0,India,Bangalore,Workplace cluster,overseas inflow,2,45.0,7.0,2020-05-06,2020-06-03,,released
+495,female,1951.0,Germany,Berlin,Community cluster,contact with patient,1,,5.0,2020-03-04,2020-03-28,,released
+496,male,2008.0,South Korea,Seoul,Family cluster,visit to Wuhan,1,,29.0,2020-04-15,2020-05-02,,released
+497,male,2007.0,China,Shenzhen,,workplace exposure,2,,,2020-04-10,2020-04-22,,released
+498,male,1958.0,Germany,Cologne,Workplace cluster,workplace exposure,1,239.0,8.0,2020-04-12,2020-05-16,,released
+499,female,2002.0,China,Wuhan,Community cluster,,4,,17.0,2020-03-10,2020-03-26,,released
+500,female,1949.0,South Korea,Busan,Hospital cluster,community spread,1,398.0,15.0,2020-05-16,2020-06-15,,released
